@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this supplementary code, please cite this release and the associated paper."
+type: software
+title: "Task-label retention and record linkage in sanitized embeddings: research artifacts"
+version: "0.1.0"
+authors:
+  - family-names: "Panagoulias"
+    given-names: "Dimitrios P."
+    email: "panagoulias_d@unipi.gr"
+  - family-names: "Tsichrintzi"
+    given-names: "Evangelia-Aikaterini"
+    email: "evina@noetiv.com"
+  - family-names: "Theocharis"
+    given-names: "Stamatios"
+    email: "stheohar@unipi.gr"
+  - family-names: "Sakkopoulos"
+    given-names: "Evangelos"
+    email: "sakkopul@unipi.gr"
+  - family-names: "Bargiotas"
+    given-names: "Ioannis"
+    email: "ioannis.bargiotas@inria.fr"

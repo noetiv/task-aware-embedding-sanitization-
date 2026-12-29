@@ -1,0 +1,17 @@
+{
+  "purpose": "Environment used to validate the reorganized supplement; not a reconstruction of every original experimental dependency",
+  "python": "3.11.16",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.22.2",
+    "sentence-transformers": "not installed",
+    "threadpoolctl": "3.8.0",
+    "ipython": "9.17.1",
+    "ipykernel": "7.3.0"
+  },
+  "tests_passed": 16
+}

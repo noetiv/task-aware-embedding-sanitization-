@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embedding-space-sanitization-supplement"
+version = "0.1.0"
+authors = [
+  { name = "Dimitrios P. Panagoulias", email = "panagoulias_d@unipi.gr" },
+  { name = "Evangelia-Aikaterini Tsichrintzi", email = "evina@noetiv.com" },
+  { name = "Stamatios Theocharis", email = "stheohar@unipi.gr" },
+  { name = "Evangelos Sakkopoulos", email = "sakkopul@unipi.gr" },
+  { name = "Ioannis Bargiotas", email = "ioannis.bargiotas@inria.fr" },
+]
+description = "Supplementary code for task-label retention and record linkage experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "transformers", "sentence-transformers", "tqdm", "threadpoolctl", "ipython", "ipykernel"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

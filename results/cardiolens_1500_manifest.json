@@ -1,0 +1,72 @@
+{
+  "config": {
+    "label_source": "visualCheXbert",
+    "utility_label": "Cardiomegaly",
+    "utility_mode": "label_retention",
+    "sensitive_target": "age_gender_group",
+    "min_rca": 0.7,
+    "max_patients": null,
+    "rare_train_patients": 100,
+    "seed": 42,
+    "representation": "clinicalbert",
+    "encoder_name": "emilyalsentzer/Bio_ClinicalBERT",
+    "encoder_revision": "main",
+    "local_files_only": false,
+    "max_length": 512,
+    "encode_batch_size": 16,
+    "pca_components": 64,
+    "gaussian_sigma": 0.08,
+    "semantic_k": 5,
+    "semantic_reference_n": 5000,
+    "lambda_privacy": 0.8,
+    "sanitizer_hidden_dim": 256,
+    "sanitizer_epochs": 10,
+    "sanitizer_lr": 0.001,
+    "batch_size": 128,
+    "privacy_sample_n": 5000,
+    "linkage_sample_n": 1500,
+    "inference_batch_size": 512
+  },
+  "device": "cuda",
+  "encoder": {
+    "representation": "clinicalbert",
+    "model": "emilyalsentzer/Bio_ClinicalBERT",
+    "revision": "main",
+    "max_length": 512,
+    "utility_mode": "label_retention",
+    "utility_label": "Cardiomegaly",
+    "text_digests": {
+      "train": "2c029901cab61063f2cf",
+      "test": "8239d73929690df0a624",
+      "nonmember": "075144efdf6adc891a64"
+    },
+    "features_version": "anatomy-v1",
+    "pca_components": 64,
+    "ordered_inputs": {
+      "train": "93c8775ff8724fb4ade3",
+      "test": "a9b3fea2848d27502f03",
+      "nonmember": "fa49e3462694bcabccf3"
+    },
+    "seed": 42
+  },
+  "sensitive_classes": [
+    "18_39|female",
+    "18_39|male",
+    "40_59|female",
+    "40_59|male",
+    "60_79|female",
+    "60_79|male",
+    "80_plus|female",
+    "80_plus|male"
+  ],
+  "split_rows": {
+    "train": 112063,
+    "test": 36704,
+    "nonmember": 37041
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "torch": "2.11.0+cu128",
+    "pandas": "3.1.1"
+  }
+}

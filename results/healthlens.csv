@@ -1,0 +1,5 @@
+domain,condition,accuracy,f1_macro,attacker_logreg_acc,attacker_rf_acc,attacker_mlp_acc,attacker_knn_acc,exact_linkage_rate,entity_linkage_rate,membership_auc
+medical,raw,0.500000,0.352931,0.232558,0.476744,0.337209,0.418605,1.000000,1.000000,1.000000
+medical,gaussian_only,0.383721,0.358660,0.197674,0.220930,0.162791,0.139535,0.010101,0.010101,1.000000
+medical,adversarial_only,0.488372,0.328125,0.232558,0.511628,0.232558,0.395349,0.005051,0.005051,0.999982
+medical,full_framework,0.395349,0.383343,0.197674,0.220930,0.151163,0.162791,0.015152,0.015152,1.000000

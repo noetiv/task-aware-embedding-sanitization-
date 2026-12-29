@@ -1,0 +1,31 @@
+{
+  "title": "Task-label retention and record linkage in sanitized embeddings: research artifacts",
+  "resource_type": "software",
+  "description": "Paper supplementary code: three clean experiment notebooks, implementation, focused tests and final aggregate results for Movielens-Adult, HealthLens and CardioLens. No source records, embedding arrays or model weights.",
+  "creators": [
+    {
+      "name": "Panagoulias, Dimitrios P."
+    },
+    {
+      "name": "Tsichrintzi, Evangelia-Aikaterini"
+    },
+    {
+      "name": "Theocharis, Stamatios"
+    },
+    {
+      "name": "Sakkopoulos, Evangelos"
+    },
+    {
+      "name": "Bargiotas, Ioannis"
+    }
+  ],
+  "version": "0.1.0",
+  "keywords": [
+    "embedding sanitization",
+    "record linkage",
+    "privacy-utility evaluation",
+    "Movielens-Adult",
+    "HealthLens",
+    "CardioLens"
+  ]
+}

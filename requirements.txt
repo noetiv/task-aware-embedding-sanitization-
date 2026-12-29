@@ -1,0 +1,15 @@
+# Aggregate Python scripts need only the standard library.
+# Full notebook workflows require these packages; historical versions are not fully locked.
+# Select a compatible PyTorch CPU/CUDA distribution separately.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+transformers
+sentence-transformers
+tqdm
+threadpoolctl
+ipython
+ipykernel
+jupyterlab

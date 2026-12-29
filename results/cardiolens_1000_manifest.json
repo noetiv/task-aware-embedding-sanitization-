@@ -1,0 +1,141 @@
+{
+  "artifact": "./healthNEW/evaluation_artifacts/healthnew_v4/manifest.json",
+  "artifact_sha256": "7f948356a5bcc0f8b371032f85d762dd73c5cd93ba4a29e4b24d02c863ae6c51",
+  "code_sha256": "9f629324e9b7f725615e56c16e69973fbab31a986a442918043d2ead71bcad3a",
+  "config": {
+    "label_source": "visualCheXbert",
+    "utility_label": "Cardiomegaly",
+    "utility_mode": "label_retention",
+    "sensitive_target": "age_gender_group",
+    "min_rca": 0.7,
+    "max_patients": null,
+    "rare_train_patients": 100,
+    "seed": 42,
+    "representation": "clinicalbert",
+    "encoder_name": "emilyalsentzer/Bio_ClinicalBERT",
+    "encoder_revision": "main",
+    "local_files_only": false,
+    "max_length": 512,
+    "encode_batch_size": 16,
+    "pca_components": 64,
+    "gaussian_sigma": 0.08,
+    "semantic_k": 5,
+    "semantic_reference_n": 5000,
+    "lambda_privacy": 0.8,
+    "sanitizer_hidden_dim": 256,
+    "sanitizer_epochs": 10,
+    "sanitizer_lr": 0.001,
+    "batch_size": 128,
+    "privacy_sample_n": 5000,
+    "linkage_sample_n": 1500,
+    "inference_batch_size": 512
+  },
+  "extended": {
+    "validation_fraction": 0.2,
+    "validation_seed": 2026,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "pair_budgets": [
+      0,
+      100,
+      500,
+      2000,
+      5000
+    ],
+    "gallery_patients": 1000,
+    "evaluation_patients": 5000,
+    "sigma_grid": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "alpha_grid": [
+      0.1,
+      0.25
+    ],
+    "neighbor_k": 5,
+    "reference_patients": 5000,
+    "utility_auc_tolerance": 0.01,
+    "utility_balanced_accuracy_tolerance": 0.01,
+    "selection_pairs": 2000,
+    "minimum_subgroup_patients": 30,
+    "bootstrap_repetitions": 200,
+    "training_patient_sizes": [
+      1000,
+      5000,
+      10000,
+      null
+    ],
+    "minimum_utility_auc": 0.9,
+    "minimum_utility_balanced_accuracy": 0.9,
+    "nonlinear_max_iter": 120
+  },
+  "refined": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "training_patient_sizes": [
+      1000,
+      5000,
+      10000,
+      null
+    ],
+    "pair_budgets": [
+      100,
+      500,
+      2000,
+      5000
+    ],
+    "ridge_alphas": [
+      0.0001,
+      0.01,
+      1.0
+    ],
+    "residual_hidden_sizes": [
+      64,
+      128
+    ],
+    "residual_components": 64,
+    "residual_max_iter": 300,
+    "raw_control_min_linkage": 0.95,
+    "label_smoothing": 1.0
+  },
+  "taxonomy": {
+    "retained": [
+      "18_39|female",
+      "18_39|male",
+      "40_59|female",
+      "40_59|male",
+      "60_79|female",
+      "60_79|male",
+      "80_plus|female",
+      "80_plus|male"
+    ],
+    "classes": [
+      "18_39|female",
+      "18_39|male",
+      "40_59|female",
+      "40_59|male",
+      "60_79|female",
+      "60_79|male",
+      "80_plus|female",
+      "80_plus|male"
+    ],
+    "training_patient_support": {
+      "60_79|male": 6439,
+      "18_39|female": 1941,
+      "60_79|female": 4862,
+      "40_59|male": 5383,
+      "80_plus|female": 2862,
+      "80_plus|male": 2611,
+      "40_59|female": 4083,
+      "18_39|male": 2671
+    }
+  },
+  "note": "Follow-up evaluation; frozen raw representations, validation-only selection, fixed target taxonomy"
+}

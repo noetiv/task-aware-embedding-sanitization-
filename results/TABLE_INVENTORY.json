@@ -1,0 +1,27 @@
+[
+  {
+    "table": "cardiolens_1000_attacks.csv",
+    "rows": 1098,
+    "source_tables": 44
+  },
+  {
+    "table": "cardiolens_1000_attack_calibration.csv",
+    "rows": 1422,
+    "source_tables": 44
+  },
+  {
+    "table": "cardiolens_1000_clinical.csv",
+    "rows": 132,
+    "source_tables": 44
+  },
+  {
+    "table": "cardiolens_1000_population.csv",
+    "rows": 616,
+    "source_tables": 44
+  },
+  {
+    "table": "cardiolens_1000_selection.csv",
+    "rows": 72,
+    "source_tables": 12
+  }
+]
